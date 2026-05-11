@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt-br" class="light">
+  <head>
+    <!-- Ajuda a carregar as fontes do Google mais rápido -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Isabela da Silva dos Santos - Portfólio</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div id="container">
+      <div id="switch" onclick="toggleMode()">
+        <button></button>
+        <span></span>
+      </div>
+
+      <nav id="menu-horizontal">
+        <ul>
+          <li><a href="#sobre">Sobre mim</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <section id="sobre" class="content-section">
+        <div id="profile">
+          <img
+            src="./imagens/avatar-light.png"
+            alt="Foto de Isabela da Silva dos Santos"
+          />
+          <h1>Isabela da Silva dos Santos</h1>
+        </div>
+
+        <h2 style="text-align: center">Sobre mim</h2>
+        <p>
+          Me chamo Isabela, tenho 29 anos e moro em Curitiba. Atualmente, sou
+          estudante de Tecnologia em Ciência de Dados, com foco em Python e
+          modelagem de bancos de dados. Tenho grande interesse pela área de
+          tecnologia e gosto de aprender como transformar lógica e programação
+          em soluções práticas para o dia a dia.
+        </p>
+
+        <p style="margin-top: 15px">
+          Atuo no setor corporativo desde 2018, trabalhando na mesma empresa ao
+          longo desses anos como Senior Representative. Essa experiência me
+          ajudou a desenvolver responsabilidade, organização e uma visão mais
+          ampla sobre processos envolvendo bancos de dados, utilizando
+          ferramentas como SQL Server, MySQL e Power BI, além de fortalecer meu
+          trabalho em equipe.
+        </p>
+
+        <p style="margin-top: 15px">
+          Além da faculdade e do trabalho, um dos meus principais hobbies é o
+          Pokémon competitivo. Gosto de estudar estratégias e participar de
+          campeonatos, algo que também estimula meu raciocínio lógico e minha
+          tomada de decisão.
+        </p>
+
+        <p style="margin-top: 15px">
+          Nas horas vagas, adoro explorar cafeterias diferentes, fotografia e
+          viagens. Gosto de registrar momentos e lugares através das fotos, além
+          de aproveitar experiências novas para relaxar e renovar as ideias.
+          ☕📸
+        </p>
+      </section>
+
+      <section id="formacao" class="content-section">
+        <h2 style="text-align: center">Formação</h2>
+        <!-- Facilita o CSS na vertical -->
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="date-tag">2025 — EM ANDAMENTO</span>
+            <h3>Tecnologia em Ciência de Dados</h3>
+            <span class="instituicao"
+              >UNINTER — CENTRO UNIVERSITÁRIO INTERNACIONAL</span
+            >
+          </div>
+
+          <div class="timeline-item">
+            <span class="date-tag">IDIOMAS</span>
+            <h3>Inglês</h3>
+            <p>Nível Intermediário.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="date-tag">CERTIFICAÇÕES</span>
+            <h3>Cursos e Certificados</h3>
+            <div class="certificates-links">
+              <a
+                href="https://app.rocketseat.com.br/certificates/982a3ed8-b82d-4543-b967-8bddddb714d7"
+                target="_blank"
+                >NLW IA</a
+              >
+              <a
+                href="https://app.rocketseat.com.br/certificates/bd82b7cc-3b9c-4d45-b8eb-1618506ceb9b"
+                target="_blank"
+                >AI for Devs</a
+              >
+              <a
+                href="https://app.rocketseat.com.br/certificates/b6ac2034-a2e5-435f-ba31-9fe7c0be1bac"
+                target="_blank"
+                >Discover</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="content-section">
+        <h2 style="text-align: center">Portfólio</h2>
+        <p
+          style="
+            text-align: center;
+            margin-bottom: 32px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0.9;
+          "
+        >
+          Aqui reuni alguns dos meus projetos que unem programação e
+          inteligência artificial, sempre focando em criar soluções práticas com
+          um visual limpo e intuitivo.
+        </p>
+
+        <div class="portfolio-grid">
+          <div class="project-card">
+            <div class="project-details">
+              <h3>NLW IA - Rocketseat</h3>
+              <div class="project-tags">
+                <span>Node.js</span><span>React</span><span>AI</span>
+              </div>
+              <p>
+                App criado durante o evento NLW para explorar como a IA pode
+                facilitar o dia a dia, automatizando a transcrição e o resumo de
+                vídeos de forma simples.
+              </p>
+              <a
+                href="https://github.com/igloomybear/NLW-IA"
+                target="_blank"
+                class="project-link"
+                style="
+                  color: var(--text-color);
+                  text-decoration: underline;
+                  font-weight: 500;
+                "
+                >Ver no GitHub</a
+              >
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-details">
+              <h3>Desenvolvimento de Portfólio</h3>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <p>
+                Desenvolvi este código para a matéria de Desenvolvimento Web,
+                focando em criar uma interface limpa, com navegação intuitiva e
+                suporte a modo escuro.
+              </p>
+              <a
+                href="https://github.com/igloomybear/Portfolio"
+                target="_blank"
+                class="project-link"
+                style="
+                  color: var(--text-color);
+                  text-decoration: underline;
+                  font-weight: 500;
+                "
+                >Ver no GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="content-section">
+        <h2 style="text-align: center">Contato</h2>
+        <p style="text-align: center; margin-bottom: 8px">
+          Curte tecnologia e dados também? Vamos nos conectar.
+        </p>
+
+        <!-- Formulário validado via script.js -->
+        <form
+          id="form-contato"
+          style="
+            margin-top: 32px;
+            text-align: left;
+            max-width: 450px;
+            margin-left: auto;
+            margin-right: auto;
+          "
+        >
+          <div style="margin-bottom: 16px">
+            <label for="nome" style="display: block; margin-bottom: 8px">
+              Nome <span style="color: #e25858">*</span>
+            </label>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              placeholder="Seu nome completo"
+              required
+              style="
+                width: 100%;
+                padding: 12px;
+                border-radius: 8px;
+                border: 1px solid var(--stroke-color);
+                background: var(--surface-color);
+                color: var(--text-color);
+              "
+            />
+          </div>
+
+          <div style="margin-bottom: 16px">
+            <label for="email" style="display: block; margin-bottom: 8px">
+              E-mail <span style="color: #e25858">*</span>
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Digite seu e-mail (ex: nome@gmail.com)"
+              required
+              style="
+                width: 100%;
+                padding: 12px;
+                border-radius: 8px;
+                border: 1px solid var(--stroke-color);
+                background: var(--surface-color);
+                color: var(--text-color);
+              "
+            />
+          </div>
+
+          <div style="margin-bottom: 16px">
+            <label for="mensagem" style="display: block; margin-bottom: 8px">
+              Mensagem <span style="color: #e25858">*</span>
+            </label>
+            <textarea
+              id="mensagem"
+              name="mensagem"
+              rows="4"
+              placeholder="Escreva sua mensagem ;)"
+              required
+              style="
+                width: 100%;
+                padding: 12px;
+                border-radius: 8px;
+                border: 1px solid var(--stroke-color);
+                background: var(--surface-color);
+                color: var(--text-color);
+                font-family: &quot;Inter&quot;, sans-serif;
+              "
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            style="
+              width: 100%;
+              padding: 12px;
+              border-radius: 8px;
+              border: 1px solid var(--stroke-color);
+              background: var(--surface-color);
+              color: var(--text-color);
+              font-weight: 500;
+              cursor: pointer;
+              transition: background 0.2s;
+            "
+          >
+            Enviar Mensagem
+          </button>
+        </form>
+
+        <div
+          id="social-links"
+          style="
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            padding: 32px 0;
+          "
+        >
+          <a
+            href="https://linkedin.com/in/isabela-s-santos"
+            target="_blank"
+            style="color: var(--text-color); font-size: 28px"
+          >
+            <ion-icon name="logo-linkedin"></ion-icon>
+          </a>
+          <a
+            href="https://github.com/isabeladasilvadossantos"
+            target="_blank"
+            style="color: var(--text-color); font-size: 28px"
+          >
+            <ion-icon name="logo-github"></ion-icon>
+          </a>
+          <a
+            href="https://instagram.com/igloomybear"
+            target="_blank"
+            style="color: var(--text-color); font-size: 28px"
+          >
+            <ion-icon name="logo-instagram"></ion-icon>
+          </a>
+          <a
+            href="https://youtube.com/@igloomybear"
+            target="_blank"
+            style="color: var(--text-color); font-size: 28px"
+          >
+            <ion-icon name="logo-youtube"></ion-icon>
+          </a>
+          <a
+            href="https://discord.com/users/igloomybear"
+            target="_blank"
+            style="color: var(--text-color); font-size: 28px"
+          >
+            <ion-icon name="logo-discord"></ion-icon>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <!-- Importação de ícones das redes sociais -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
